@@ -1,0 +1,53 @@
+# Environment & secrets
+.env
+.env.local
+*.key
+*.pem
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+dist/
+build/
+
+# Node / Frontend (Stage 4)
+node_modules/
+frontend/dist/
+.vite/
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+
+# Model weights, adapters & large artifacts
+models/
+adapters/
+checkpoints/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+mlruns/
+mlartifacts/
+
+# Large local eval outputs / temp logs
+logs/
+*.log
+tmp/
+.DS_Store
+
+# Agent-only instructions, guides & local skill folders
+AGENTS.md
+SKILLS_AND_PLUGINS.md
+.agent/
+.agents/
+.claude/
+.cursor/
+

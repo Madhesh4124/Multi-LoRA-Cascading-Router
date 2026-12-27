@@ -1,0 +1,23 @@
+# ============================================================
+# Local CPU / Dev Dependencies ($0 — no GPU required)
+# GPU / Training deps (torch, vllm, peft, bitsandbytes, trl,
+# transformers, mlflow) will live in Colab notebooks and an
+# optional requirements-gpu.txt later.
+# ============================================================
+
+# API & Validation
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+pydantic>=2.9.0
+python-dotenv>=1.0.1
+httpx>=0.27.0
+
+# Deterministic Gates
+sqlglot>=25.0.0
+
+# CPU Router Baseline & Math
+numpy>=1.26.0
+scikit-learn>=1.5.0
+
+# Testing
+pytest>=8.3.0
