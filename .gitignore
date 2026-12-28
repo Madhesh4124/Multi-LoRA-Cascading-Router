@@ -44,7 +44,6 @@ tmp/
 .DS_Store
 
 # Agent-only instructions, guides & local skill folders
-AGENTS.md
 SKILLS_AND_PLUGINS.md
 .agent/
 .agents/
